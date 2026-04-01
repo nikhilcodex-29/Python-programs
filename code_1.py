@@ -830,13 +830,31 @@
 #     if b == l:
 #         return a
 #     else:
-#         return a + mult(a, b - 1)
+#         return a + mult(a, b-1)
+#     print(mult(5, 3))
+
 
 # fibbonaci series using recursive function
 # def fibbonacci(n):
 #     if n==0:
 #         return 0
-#     else:
+#     elif n==1:
 #         return 1
-# for i in range(n):
-    
+#     else:
+#         return fibbonacci(n-1) + fibbonacci(n-2)
+# for i in range(10):
+#     print(fibbonacci(i), end = " ")
+
+# using recursive functon find the ways to get amount = 6 by using coins of 1,2,5
+# def count_ways(amount, coins):
+#     if amount == 0:
+#         return 1
+#     if amount < 0:
+#         return 0
+#     if len(coins) == 0 and amount > 0:
+#         return 0
+#     return count_ways(amount, coins[:-1]) + count_ways(amount - coins[-1], coins)
+# amount = 12
+# coins = [1, 2, 5]
+
+# print(count_ways(amount, coins))
